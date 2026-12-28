@@ -1,13 +1,170 @@
 <!DOCTYPE html>
-<html>
+<html lang="en" class="scroll-smooth">
 <head>
-	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>test test</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>[YOUR NAME] | Senior E-Commerce & Full-Stack Architect</title>
+    <!-- Tailwind CSS via CDN for clean, modern styling without extra files -->
+    <script src="https://tailwindcss.com"></script>
+    <!-- FontAwesome for Tech & Social Icons -->
+    <link rel="stylesheet" href="https://cloudflare.com">
+    <style>
+        /* Custom subtle styling */
+        .gradient-text {
+            background: linear-gradient(90deg, #38bdf8, #818cf8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
 </head>
-<body>
+<body class="bg-slate-950 text-slate-200 font-sans antialiased selection:bg-sky-500 selection:text-white">
 
-	Welcome to my git repo
+    <!-- ================= NAVBAR ================= -->
+    <header class="fixed w-full top-0 z-50 bg-slate-950/80 backdrop-blur-md border-b border-slate-800">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <a href="#" class="text-xl font-bold tracking-wider text-white">
+                &lt;<span class="text-sky-400">[YOUR_LOGO / NAME]</span> /&gt;
+            </a>
+            <nav class="hidden md:flex space-x-8 text-sm font-medium text-slate-300">
+                <a href="#about" class="hover:text-sky-400 transition">About</a>
+                <a href="#skills" class="hover:text-sky-400 transition">Tech Stack</a>
+                <a href="#architecture" class="hover:text-sky-400 transition">System Design</a>
+                <a href="#projects" class="hover:text-sky-400 transition">Projects</a>
+                <a href="#experience" class="hover:text-sky-400 transition">Experience</a>
+                <a href="#contact" class="hover:text-sky-400 transition">Contact</a>
+            </nav>
+            <a href="#contact" class="px-4 py-2 text-sm font-semibold rounded-lg bg-sky-500 hover:bg-sky-600 text-white transition">
+                Hire / Connect
+            </a>
+        </div>
+    </header>
 
-</body>
-</html>	
+    <!-- ================= HERO SECTION ================= -->
+    <section class="pt-32 pb-20 md:pt-44 md:pb-32 px-4 max-w-6xl mx-auto">
+        <div class="max-w-3xl">
+            <p class="text-sky-400 font-mono text-sm mb-3">Hi, my name is</p>
+            <h1 class="text-4xl sm:text-6xl font-extrabold text-white tracking-tight mb-4">
+                [YOUR FULL NAME]
+            </h1>
+            <h2 class="text-2xl sm:text-4xl font-bold gradient-text mb-6">
+                E-Commerce Solutions Architect & Full-Stack Developer.
+            </h2>
+            <p class="text-slate-400 text-lg leading-relaxed mb-8">
+                [PLACEHOLDER: Apne baare mein 2-3 lines likhein. Example: I specialize in building scalable e-commerce ecosystems, high-throughput backend microservices using Java Spring Boot & PHP, modern frontends in React & Angular, and seamless ERP/CRM/Payment platform integrations.]
+            </p>
+            <div class="flex flex-wrap gap-4">
+                <a href="#projects" class="px-6 py-3 rounded-lg bg-sky-500 hover:bg-sky-600 text-white font-semibold transition">
+                    View My Work
+                </a>
+                <!-- PLACEHOLDER: Resume link update karein -->
+                <a href="[LINK_TO_YOUR_RESUME.pdf]" target="_blank" class="px-6 py-3 rounded-lg border border-slate-700 hover:border-sky-400 text-slate-300 hover:text-white font-semibold transition">
+                    <i class="fas fa-download mr-2"></i> Download Resume
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= ABOUT & HIGHLIGHTS ================= -->
+    <section id="about" class="py-20 bg-slate-900/50 border-y border-slate-800/80 px-4">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-10 items-center">
+            <div class="md:col-span-2">
+                <h3 class="text-2xl font-bold text-white mb-4 flex items-center">
+                    <span class="text-sky-400 font-mono mr-2">01.</span> About Me
+                </h3>
+                <div class="space-y-4 text-slate-400 leading-relaxed">
+                    <p>
+                        [PLACEHOLDER PARAGRAPH 1: Apna total experience, core domain expertise (e.g., B2B/B2C E-commerce, Magento/Adobe Commerce, Custom Storefronts), aur problem-solving approach yahan likhein.]
+                    </p>
+                    <p>
+                        [PLACEHOLDER PARAGRAPH 2: Apne architecture aur integration experience ke baare mein likhein—jaise third-party APIs, XML/EDI feeds, payment gateways, aur high-traffic database optimization.]
+                    </p>
+                </div>
+            </div>
+            <!-- Quick Stats Placeholder Cards -->
+            <div class="grid grid-cols-2 gap-4">
+                <div class="p-5 rounded-xl bg-slate-900 border border-slate-800 text-center">
+                    <span class="block text-3xl font-extrabold text-sky-400">[X]+</span>
+                    <span class="text-xs text-slate-400 uppercase tracking-wider mt-1 block">Years Experience</span>
+                </div>
+                <div class="p-5 rounded-xl bg-slate-900 border border-slate-800 text-center">
+                    <span class="block text-3xl font-extrabold text-indigo-400">[XX]+</span>
+                    <span class="text-xs text-slate-400 uppercase tracking-wider mt-1 block">E-Commerce Stores</span>
+                </div>
+                <div class="p-5 rounded-xl bg-slate-900 border border-slate-800 text-center">
+                    <span class="block text-3xl font-extrabold text-emerald-400">[XX]+</span>
+                    <span class="text-xs text-slate-400 uppercase tracking-wider mt-1 block">3rd-Party Integrations</span>
+                </div>
+                <div class="p-5 rounded-xl bg-slate-900 border border-slate-800 text-center">
+                    <span class="block text-3xl font-extrabold text-amber-400">99.9%</span>
+                    <span class="text-xs text-slate-400 uppercase tracking-wider mt-1 block">System Uptime</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= TECHNICAL SKILLS ================= -->
+    <section id="skills" class="py-20 px-4 max-w-6xl mx-auto">
+        <h3 class="text-2xl font-bold text-white mb-10 flex items-center">
+            <span class="text-sky-400 font-mono mr-2">02.</span> Technical Arsenal
+        </h3>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- Backend -->
+            <div class="p-6 rounded-xl bg-slate-900 border border-slate-800 hover:border-sky-500/50 transition">
+                <div class="text-sky-400 text-2xl mb-3"><i class="fas fa-server"></i></div>
+                <h4 class="text-lg font-bold text-white mb-3">Backend & Core</h4>
+                <ul class="space-y-2 text-sm text-slate-400">
+                    <li>• Java & Spring Boot</li>
+                    <li>• PHP (Laravel / Magento)</li>
+                    <li>• RESTful APIs & Microservices</li>
+                    <li>• [ADD MORE BACKEND TECH]</li>
+                </ul>
+            </div>
+
+            <!-- Frontend -->
+            <div class="p-6 rounded-xl bg-slate-900 border border-slate-800 hover:border-indigo-500/50 transition">
+                <div class="text-indigo-400 text-2xl mb-3"><i class="fas fa-code"></i></div>
+                <h4 class="text-lg font-bold text-white mb-3">Frontend</h4>
+                <ul class="space-y-2 text-sm text-slate-400">
+                    <li>• JavaScript (ES6+) / TypeScript</li>
+                    <li>• React.js</li>
+                    <li>• AngularJS / Angular</li>
+                    <li>• HTML5, CSS3, Tailwind</li>
+                </ul>
+            </div>
+
+            <!-- Database & Data Formats -->
+            <div class="p-6 rounded-xl bg-slate-900 border border-slate-800 hover:border-emerald-500/50 transition">
+                <div class="text-emerald-400 text-2xl mb-3"><i class="fas fa-database"></i></div>
+                <h4 class="text-lg font-bold text-white mb-3">Database & Data</h4>
+                <ul class="space-y-2 text-sm text-slate-400">
+                    <li>• MySQL (Query Tuning & Indexing)</li>
+                    <li>• XML / XSLT / JSON / SOAP</li>
+                    <li>• Redis / Caching Strategies</li>
+                    <li>• [ADD OTHER DBs e.g. PostgreSQL]</li>
+                </ul>
+            </div>
+
+            <!-- Integrations & Architecture -->
+            <div class="p-6 rounded-xl bg-slate-900 border border-slate-800 hover:border-amber-500/50 transition">
+                <div class="text-amber-400 text-2xl mb-3"><i class="fas fa-project-diagram"></i></div>
+                <h4 class="text-lg font-bold text-white mb-3">E-Com & Integrations</h4>
+                <ul class="space-y-2 text-sm text-slate-400">
+                    <li>• Payment Gateways & OMS/ERP</li>
+                    <li>• System Design & Architecture</li>
+                    <li>• Git, Docker, CI/CD</li>
+                    <li>• [ADD PLATFORMS e.g. Shopify/Adobe]</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= SYSTEM DESIGN & ARCHITECTURE SHOWCASE ================= -->
+    <section id="architecture" class="py-20 bg-slate-900/50 border-y border-slate-800/80 px-4">
+        <div class="max-w-6xl mx-auto">
+            <h3 class="text-2xl font-bold text-white mb-4 flex items-center">
+                <span class="text-sky-400 font-mono mr-2">03.</span> System Design & Platform Integrations
+            </h3>
+            <p class="text-slate-400 mb-10 max-w-2xl">
+                [PLACEHOLDER: Yahan aap apne architectural case studies ya high-level integration flows dikha sakte hain.]
+            </p>
+
